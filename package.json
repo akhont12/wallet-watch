@@ -1,0 +1,19 @@
+{
+  "name": "wallet-watch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Poll an EVM-style address balance and emit JSONL delta events.",
+  "author": "Lucas Fournier",
+  "license": "MIT",
+  "bin": {
+    "wwatch": "./src/cli.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/rpc.ts && node --experimental-strip-types --check src/watcher.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
